@@ -1,0 +1,201 @@
+body {
+  font-family: 'Sora', sans-serif;
+  background-color: #121214;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+}
+
+.Numbers {
+ font-size: 24px;
+ font-weight: bold;
+ display: flex;
+ align-items: center;
+ gap: 11px;
+ margin-left: 120px;
+ margin-top: 74px;
+}
+
+#SorteadorNumeros {
+  height: 224px;
+  width: 508px;
+  top: 203px;
+  left: 134px;
+  position:absolute;
+}
+
+.caracteristicas {
+ font-family: 'Overline';
+ height: 24px;
+ width: 508px;
+ color: grey;
+}
+
+h1 {
+  width: 504px;
+  height: 188px;
+  font-size: 70px;
+  font-weight: bold;
+  text-align: left;
+  margin-top: 12px;
+  margin-bottom: 38px;
+} 
+
+.iconlista {
+  list-style: none;
+}
+
+.questinstrucao {
+  color: #C58DE7;
+  font-size: 18px;
+  width: 358px;
+  height: 21px;;
+}
+
+.txt, .txt1 {
+  font-size: 16px;
+  margin-left: 28px;
+  margin-bottom: 36px;
+}
+
+#querosortear {
+  margin-top: 123px;
+  margin-left: 850px;
+  height: 80px;
+  width: 482px;
+}
+
+.sortear{
+  width: 482px;
+  height: 30px;
+  font-weight: bold;
+}
+
+.txtsortear {
+  width: 482px;
+  height: 48px;
+}
+
+.quantidade {
+  margin-top: 40px;
+  font-size: 14px;
+  margin-right: 8px;
+  
+}
+
+.btnnumeros {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.campo-numeros, .campo-de {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#numeros, #numerosDe, #numerosA {
+  background: transparent;
+  border: 2px solid #FFFFFF;
+  color: #FFFFFF;
+  padding: 8px 4px;
+  font-size: 24px;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 8px;
+  width: 70px;
+  height: 60px;
+  box-sizing: border-box;
+  margin-bottom: 40px;
+}
+
+#numeros:focus, #numerosDe:focus {
+  outline: none;
+  border-color: #C58DE7;
+}
+
+#numeros:focus {
+  outline: none;
+  border-color: #C58DE7;
+}
+
+/* Toggle Switch Styles */
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.toggle-label {
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 34px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #333;
+  transition: 0.4s;
+  border-radius: 34px;
+  border: 2px solid #FFFFFF;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 24px;
+  width: 22px;
+  left: 3px;
+  bottom: 3px;
+  background-color: #FFFFFF;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #C58DE7;
+}
+
+input:checked + .slider:before {
+  transform: translateX(20px);
+}
+
+#btnsorte {
+  width: 482px;
+  height: 56px;
+  background: transparent;
+  border: 2px solid #FFFFFF;
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 40px;
+  transition: all 0.3s ease;
+}
+
+#btnsorte:hover {
+  background-color: #C58DE7;
+  border-color: #C58DE7;
+  transform: translateY(-2px);
+}
+

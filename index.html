@@ -1,0 +1,62 @@
+
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteio de Números</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+      <div class="Numbers">
+        <img src="assent/iconumbers.png" alt="icone da cor roxa">NUMBERS
+    </div>
+
+    <div id="SorteadorNumeros">
+        <main>
+        <div class="caracteristicas">ONLINE - GRATUITO</div>
+        <div><h1>SORTEADOR DE NÚMEROS</h1></div>
+        <div class="instrucao">
+            <li class="iconlista"><img src="assent/Frame.svg" alt="ícone" style="width: 20px; height: 20px; margin-right: 8px;"><span class="questinstrucao">Como funciona o sorteador de números?</span></li>
+            <div class="txt1">O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do intervalo especificado pelo usuário.</div>
+            <li class="iconlista"><img src="assent/Frame.svg" alt="ícone" style="width: 20px; height: 20px; margin-right: 8px;"><span class="questinstrucao">Posso escolher o intervalo dos números?</span></li>
+            <div class="txt">Sim, você pode definir os valores mínimo e máximo para o intervalo dos números sorteados.</div>
+        </div>
+        </main>
+    </div>
+
+    <div id="querosortear">
+        <main>
+        <div class="sortear">QUERO SORTEAR:</div>
+        <div class="txtsortear">defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido e fácil!</div>
+        <div class="btnnumeros">
+            <div class="campo-numeros">
+                <div class="quantidade">NÚMEROS</div>
+                <input id="numeros" type="text"  maxlength="1" title="Digite apenas um número de 1 a 3" required/>
+            </div>
+            <div class="campo-de">
+                <div class="quantidade">DE</div>
+                <input id="numerosDe" type="text" maxlength="3" title="Digite um número de 1 a 100" required/>
+            </div>
+            <div class="campo-de">
+                <div class="quantidade">A</div>
+                <input id="numerosA" type="text" maxlength="3" title="Digite um número de 1 a 100" required/>
+            </div>
+        </div>
+        <div class="toggle-container">
+            <label class="toggle-switch">
+                <input type="checkbox" id="toggleRepeticao">
+                <span class="slider"></span>
+            </label>
+             <label class="toggle-label">Não repetir números</label>
+        </div>
+        <div>
+            <button id="btnsorte"> Sortear <span class="seta-icon">→</span></button> 
+        </div>
+        </main>
+    </div>
+   
+    <script src="script.js"></script>
+</body>
+
+</html>
